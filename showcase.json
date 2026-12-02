@@ -4,6 +4,13 @@
   "goatcounter": "berdy",
   "puzzles": [
     {
+      "slug": "niracle-sudoku",
+      "title": "Niracle Sudoku",
+      "play": "https://sudokupad.app/m1sm5ot8ka",
+      "lmd": "000WBD",
+      "picture": "pictures/niracle-sudoku.jpg"
+    },
+    {
       "slug": "24-sudoku",
       "title": "24 Sudoku",
       "play": "https://sudokupad.app/cwdd529czc",
