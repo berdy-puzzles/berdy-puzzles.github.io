@@ -4,6 +4,13 @@
   "goatcounter": "berdy",
   "puzzles": [
     {
+      "slug": "snakedoku",
+      "title": "Snakedoku",
+      "play": "https://sudokubank.com/puzzles/a456eff2-3162-4cb0-b925-f4061386b115",
+      "lmd": "000WG7",
+      "picture": "pictures/snakedoku.jpg"
+    },
+    {
       "slug": "niracle-sudoku",
       "title": "Niracle Sudoku",
       "play": "https://sudokupad.app/m1sm5ot8ka",
