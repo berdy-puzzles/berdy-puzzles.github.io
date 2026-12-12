@@ -2,9 +2,10 @@
   "opts": {
     "user": "berdy",
     "wait_secs": 1,
-    "updated": "2026-12-07"
+    "updated": "2026-12-11"
   },
   "choices": [
+    "000WIM:6x6x6 Shading Adventure",
     "000WG7:Snakedoku",
     "000WBD:Niracle Sudoku",
     "000W7Z:24 Sudoku",

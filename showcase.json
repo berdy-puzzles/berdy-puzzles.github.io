@@ -4,6 +4,13 @@
   "goatcounter": "berdy",
   "puzzles": [
     {
+      "slug": "6x6x6-shading-adventure",
+      "title": "6x6x6 Shading Adventure",
+      "play": "https://sudokupad.app/j1tgs7dlim",
+      "lmd": "000WIM",
+      "picture": "pictures/6x6x6-shading-adventure.jpg"
+    },
+    {
       "slug": "snakedoku",
       "title": "Snakedoku",
       "play": "https://sudokubank.com/puzzles/a456eff2-3162-4cb0-b925-f4061386b115",
