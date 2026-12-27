@@ -4,18 +4,11 @@
   "goatcounter": "berdy",
   "puzzles": [
     {
-      "slug": "peppermint-pinwheels",
-      "title": "Peppermint Pinwheels",
-      "play": "https://sudokupad.app/ag2g7oddhz",
-      "lmd": "000WR6",
-      "picture": "pictures/peppermint-pinwheels.jpg"
-    },
-    {
-      "slug": "getting-eaten-by-a-snake",
-      "title": "Getting Eaten by a Snake Changes You...",
-      "play": "https://sudokupad.app/h83zxugjsb",
-      "lmd": "000WR7",
-      "picture": "pictures/getting-eaten-by-a-snake.jpg"
+      "slug": "friendly-neighborhood-sums",
+      "title": "Friendly Neighborhood Sums",
+      "play": "https://sudokupad.app/ad1ptahecb",
+      "lmd": "000WR9",
+      "picture": "pictures/friendly-neighborhood-sums.jpg"
     },
     {
       "slug": "rockin-around-the-christmas-wreath",
@@ -25,11 +18,18 @@
       "picture": "pictures/rockin-around-the-christmas-wreath.jpg"
     },
     {
-      "slug": "friendly-neighborhood-sums",
-      "title": "Friendly Neighborhood Sums",
-      "play": "https://sudokupad.app/ad1ptahecb",
-      "lmd": "000WR9",
-      "picture": "pictures/friendly-neighborhood-sums.jpg"
+      "slug": "getting-eaten-by-a-snake",
+      "title": "Getting Eaten by a Snake Changes You...",
+      "play": "https://sudokupad.app/h83zxugjsb",
+      "lmd": "000WR7",
+      "picture": "pictures/getting-eaten-by-a-snake.jpg"
+    },
+    {
+      "slug": "peppermint-pinwheels",
+      "title": "Peppermint Pinwheels",
+      "play": "https://sudokupad.app/ag2g7oddhz",
+      "lmd": "000WR6",
+      "picture": "pictures/peppermint-pinwheels.jpg"
     },
     {
       "slug": "6x6x6-shading-adventure",
